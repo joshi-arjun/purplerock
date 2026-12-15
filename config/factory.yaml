@@ -1,0 +1,33 @@
+llm:
+  temperature: 0.3
+  cooldown_sec: 90
+  tiers:
+    planner:
+      - "gemini-3.5-flash-lite"
+      - "gemini-3.1-flash-lite"
+      - "gemini-3.5-flash"
+    coder:
+      - "gemini-3.6-flash"
+      - "gemini-3.5-flash"
+      - "gemini-2.5-pro"
+      - "gemini-3.5-flash-lite"
+    qa:
+      - "gemini-3.5-flash-lite"
+      - "gemini-3.1-flash-lite"
+      - "gemini-3.5-flash"
+
+tts:
+  voice: "en-US-AndrewNeural"
+  beat_padding_sec: 0.35
+
+manim:
+  draft_quality: "-ql"      # Fast 480p15 for --draft and self-healing checks
+  final_quality: "-qh"      # Crisp 1080p60 for non-draft final renders
+  bg_color: "#000000"
+  max_code_retries: 3
+  max_qa_retries: 2
+  enable_vision_qa: true
+
+audio:
+  piano_path: "assets/piano_loop.mp3"
+  piano_volume: 0.12
